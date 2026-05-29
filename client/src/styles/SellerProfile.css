@@ -1,0 +1,111 @@
+/* SellerProfile.css — cars-portal style */
+
+.seller-profile-container {
+  max-width: 800px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #86001f;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.seller-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 8px;
+  padding: 22px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.07);
+  margin-bottom: 18px;
+}
+
+.seller-avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background-color: #86001f;
+  color: #fff;
+  font-size: 1.7rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.seller-info h2 {
+  margin: 0 0 6px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #213547;
+}
+
+.seller-info p {
+  margin: 3px 0;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #213547;
+}
+
+.login-notice {
+  background: #fff8e1;
+  border: 1px solid #ffe082;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  font-size: 0.9rem;
+  color: #7a6000;
+}
+
+.login-notice .link {
+  color: #86001f;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.own-profile-notice {
+  background: #e8f5e9;
+  border: 1px solid #a5d6a7;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  font-size: 0.9rem;
+  color: #2e7d32;
+}
+
+.seller-loading {
+  text-align: center;
+  margin-top: 60px;
+  color: #adb5bd;
+}
+
+@media (max-width: 576px) {
+  .seller-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}

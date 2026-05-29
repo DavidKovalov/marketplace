@@ -1,0 +1,66 @@
+/* ─── Hero Slider ─── */
+
+.home-hero--slider {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 0.4s ease;
+}
+
+.hero-fade-in  { opacity: 1; transition: opacity 0.4s ease; }
+.hero-fade-out { opacity: 0; transition: opacity 0.4s ease; }
+
+/* Крапки — знизу по центру */
+.hero-dots {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 20;
+}
+
+.hero-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.45);
+  border: 2px solid rgba(255,255,255,0.8);
+  padding: 0;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s;
+}
+
+.hero-dot.active {
+  background: #ffc107;
+  border-color: #ffc107;
+  transform: scale(1.35);
+}
+
+.hero-dot:hover:not(.active) {
+  background: rgba(255,255,255,0.8);
+}
+
+/* Прогрес-бар знизу */
+.hero-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: rgba(255,255,255,0.2);
+  z-index: 20;
+}
+
+.hero-progress-bar {
+  height: 100%;
+  background: #ffc107;
+  width: 0%;
+  animation: heroProgress 10s linear forwards;
+}
+
+@keyframes heroProgress {
+  from { width: 0%; }
+  to   { width: 100%; }
+}

@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* ═══════════════════════════════════════════
+   NAVBAR — cars-portal style
+═══════════════════════════════════════════ */
+.navbar {
+  min-height: 60px;
+  background-color: #fff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Logo */
+.navbar-logo a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navbar-logo h2 {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #213547;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.navbar-logo h2 span {
+  color: #86001f;
+}
+
+/* Links container */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Base link style */
+.navbar-links a {
+  color: #213547;
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.navbar-links a:hover {
+  color: #86001f;
+  background: rgba(134,0,31,0.05);
+}
+
+.navbar-links a.active {
+  font-weight: 600;
+  color: #213547;
+}
+
+/* Add car — accent outlined */
+.navbar-links a.nav-add {
+  color: #86001f;
+  border-color: rgba(134,0,31,0.3);
+  font-weight: 600;
+}
+.navbar-links a.nav-add:hover {
+  background: rgba(134,0,31,0.07);
+  border-color: #86001f;
+}
+
+/* Login — ghost border */
+.navbar-links a.nav-login {
+  color: #213547;
+  border-color: #ced4da;
+}
+.navbar-links a.nav-login:hover {
+  border-color: #86001f;
+  color: #86001f;
+}
+
+/* Register — filled */
+.navbar-links a.nav-register {
+  background-color: #86001f;
+  color: #fff !important;
+  border-color: #86001f;
+  font-weight: 600;
+}
+.navbar-links a.nav-register:hover {
+  background-color: #6d0019;
+  border-color: #6d0019;
+}
+
+/* User name chip */
+.user-name {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #213547;
+  padding: 5px 12px;
+  background: #f5f5f5;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 20px;
+}
+
+/* Logout */
+.logout-btn {
+  background: transparent;
+  border: 1px solid rgba(220,53,69,0.35);
+  color: #dc3545;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.logout-btn:hover {
+  background: rgba(220,53,69,0.07);
+  border-color: #dc3545;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Divider */
+.navbar-divider {
+  width: 1px;
+  height: 20px;
+  background: rgba(0,0,0,0.1);
+  margin: 0 6px;
+}
